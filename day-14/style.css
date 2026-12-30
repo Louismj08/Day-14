@@ -1,0 +1,44 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.practice-box{
+    position: relative;
+    background-color: rgb(28, 141, 240);
+    top: 10px;
+    left: 10px;
+    width: 300px;
+    height: 300px;
+}
+.card{
+    position: relative;
+    background-color: black;
+    width: 150px;
+    height: 150px;
+}
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgb(141, 150, 158);
+    width: 50px;
+    height: 25px;
+    text-align: center;
+}
+.navbar{  
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #0b2a6b;
+}
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: inline-block;
+    background-color: rgb(28, 141, 240);
+    padding: 5px 10px;
+}
+.Text{
+    color: white;
+}
